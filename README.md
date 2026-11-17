@@ -34,6 +34,7 @@ Every graphic above is a plain SVG file drawn entirely from rectangles by a smal
 | `profile.json` | Everything you edit by hand: name, role, loadout, achievements, hackathon counts and the list of quests (islands). |
 | `scripts/pixel.py` | A tiny pixel-art toolkit: a 5×7 bitmap font, sprite drawing, and a `Canvas` that merges pixels into one `<path>` per colour to keep the files small. |
 | `scripts/gen.py` | Renders `assets/hud.svg` (player card), `assets/quest-map.svg` (blimp tour and contribution city) and `assets/quests/` (one card per island, plus the header and footer strips) from `profile.json` and `data/stats.json`. It also rewrites the card grid between the `<!-- quests:start -->` and `<!-- quests:end -->` markers in this README. |
+| `scripts/avatar.py` | Renders `assets/avatar.png`, a 1024×1024 profile picture of the player-card cat in a reticle ring. Run it by hand (`python3 scripts/avatar.py`) and upload the PNG under **Settings → Public profile**. |
 | `scripts/fetch_stats.py` | Calls the GitHub GraphQL API and writes `data/stats.json`: lifetime contributions, commits, PRs, repos contributed to and the last 52 weeks of activity. |
 | `.github/workflows/profile.yml` | Runs fetch, then render, then commit. It runs daily at 09:17 UTC, on manual dispatch, and on pushes that touch `profile.json` or `scripts/`. |
 | `assets/` | The generated SVGs. Don't edit these by hand, because the next run overwrites them. |

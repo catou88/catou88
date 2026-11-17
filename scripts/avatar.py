@@ -14,7 +14,7 @@ import sys
 import zlib
 
 sys.path.insert(0, os.path.dirname(__file__))
-from gen import CAT_AVATAR, CYAN, PINK, ROOT, SKY  # noqa: E402
+from gen import CAT_AVATAR, CYAN, ROOT, SKY  # noqa: E402
 
 GRID = 64  # logical pixels per side
 CAT_COLORS = {"o": "#ffa94d", "p": "#ff8fb1", "d": "#e0761f", "e": "#1a1033", "W": "#ffffff", "w": "#fff1e0"}
@@ -62,19 +62,14 @@ def build_grid():
         for dy in range(2):
             for dx in range(2):
                 g[ny + dy][nx + dx] = rgb(CYAN)
-    # panel + pink frame, same as the HUD avatar
-    x0, y0, s = 14, 14, 36
-    for y in range(y0, y0 + s):
-        for x in range(x0, x0 + s):
-            edge = x in (x0, x0 + s - 1) or y in (y0, y0 + s - 1)
-            g[y][x] = rgb(PINK) if edge else rgb("#11173d")
-    # the cat, 2x2 logical pixels per sprite pixel
+    # the cat, centred, 2x2 logical pixels per sprite pixel
+    x0 = y0 = (GRID - 2 * len(CAT_AVATAR)) // 2
     for sy, row in enumerate(CAT_AVATAR):
         for sx, ch in enumerate(row):
             if ch in CAT_COLORS:
                 for dy in (0, 1):
                     for dx in (0, 1):
-                        g[y0 + 2 + sy * 2 + dy][x0 + 2 + sx * 2 + dx] = rgb(CAT_COLORS[ch])
+                        g[y0 + sy * 2 + dy][x0 + sx * 2 + dx] = rgb(CAT_COLORS[ch])
     return g
 
 

@@ -163,6 +163,53 @@ ICONS = {
         "cwwwwwwwwc",
         "cccccccccc",
     ], {"b": "#7a4fb8", "g": GOLD, "r": PINK, "w": "#e8ecff", "c": CYAN}),
+    "rocket": ([
+        "....w....",
+        "...wcw...",
+        "...wcw...",
+        "..wwwww..",
+        "..wcccw..",
+        "..wcWcw..",
+        "..wcccw..",
+        ".pwwwwwp.",
+        "pp.www.pp",
+        "...o.o...",
+        "....o....",
+    ], {"w": "#e8ecff", "c": CYAN, "W": "#ffffff", "p": PINK, "o": GOLD}),
+    "bike": ([
+        "...pp....hh..",
+        "....m....m...",
+        "....mmmmmm...",
+        ".cccm.m.mccc.",
+        "c...cm.mc...c",
+        "c.m.c.y.c.m.c",
+        "c...c...c...c",
+        ".ccc.....ccc.",
+    ], {"p": PINK, "h": "#c3cbff", "m": "#9aa6d8", "c": CYAN, "y": GOLD}),
+    "signpost": ([
+        ".....m.....",
+        "..cccccccc.",
+        "..ccccccccc",
+        "..cccccccc.",
+        ".....m.....",
+        ".pppppppp..",
+        "ppppppppp..",
+        ".pppppppp..",
+        ".....m.....",
+        ".....m.....",
+        "...mmmmm...",
+    ], {"c": CYAN, "p": PINK, "m": "#9aa6d8"}),
+    "bowl": ([
+        "..s..s..s...",
+        "...s..s..s..",
+        "..s..s..s...",
+        "oooooooooooo",
+        "pppppppppppp",
+        ".pWpppppppp.",
+        "..pppppppp..",
+        "...pppppp...",
+        "....mmmm....",
+    ], {"s": "#c3cbff", "o": GOLD, "p": PINK, "W": "#ffffff", "m": "#9aa6d8"}),
     "beacon": ([
         "...r...",
         "..rrr..",
@@ -300,8 +347,8 @@ def quest_map(profile, stats):
     rng = random.Random(88)
     quests = profile["quests"]
     n = len(quests)
-    per_row = n if n <= 5 else math.ceil(n / 2)
-    nrows = math.ceil(n / per_row)
+    nrows = math.ceil(n / 5)  # at most 5 islands per row, rows balanced
+    per_row = math.ceil(n / nrows)
     H = 445 + (nrows - 1) * 345
     jit = (8, -14, 16, -20, 2)
     xs, tops, rowof = [], [], []

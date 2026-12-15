@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hud.svg" width="100%" alt="CATOU88 player card: level, lifetime contributions, commits, collab repos, 1 hackathon win, 3 hackathon entries, 8 team projects">
+<img src="assets/hud.svg" width="100%" alt="CATOU88 player card: level, lifetime contributions, commits, collab repos, 2 hackathon wins, 4 hackathon entries, 8 team projects">
 
 <img src="assets/quest-map.svg" width="100%" alt="Quest log: a cat flies a blimp over twelve floating islands, one for each project, above a city built from my contribution graph">
 

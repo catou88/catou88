@@ -15,8 +15,8 @@
     "YOLO"
   ],
   "manual_stats": {
-    "hackathon_wins": 1,
-    "hackathons": 3,
+    "hackathon_wins": 2,
+    "hackathons": 4,
     "team_projects": 8
   },
   "quests": [
@@ -88,7 +88,7 @@
       "name": "MEALMATCH",
       "tech": "AGENT HACKS",
       "blurb": "Food agent that compares Uber Eats and DoorDash and builds your cart",
-      "tag": "HACKATHON",
+      "tag": "WINNER",
       "icon": "bowl",
       "repo": "https://github.com/blar-tw/agenthacks"
     },
@@ -102,7 +102,7 @@
     },
     {
       "name": "BAY WHEELS",
-      "tech": "IEOR 240",
+      "tech": "STOCHASTIC OPT",
       "blurb": "Plans overnight bike moves for many possible days, 12% cheaper",
       "tag": "CO-OP",
       "icon": "bike",
@@ -112,7 +112,7 @@
       "name": "ROCKETX",
       "tech": "PY + POSTGRES",
       "blurb": "Autonomous ground segment that runs missions in a space race sim",
-      "tag": "CO-OP",
+      "tag": "HACKATHON",
       "icon": "rocket",
       "repo": "https://github.com/rishabhcli/rocketx"
     }

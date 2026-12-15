@@ -2,12 +2,22 @@
   "login": "catou88",
   "display_name": "CATOU88",
   "role": "FULL-STACK BUILDER",
-  "loadout": ["GO", "JAVA", "TS", "PY"],
-  "achievements": ["PULL SHARK X2", "QUICKDRAW", "PAIR EXTRAORDINAIRE", "YOLO"],
+  "loadout": [
+    "GO",
+    "JAVA",
+    "TS",
+    "PY"
+  ],
+  "achievements": [
+    "PULL SHARK X2",
+    "QUICKDRAW",
+    "PAIR EXTRAORDINAIRE",
+    "YOLO"
+  ],
   "manual_stats": {
     "hackathon_wins": 1,
-    "hackathons": 2,
-    "team_projects": 4
+    "hackathons": 3,
+    "team_projects": 8
   },
   "quests": [
     {
@@ -73,6 +83,38 @@
       "tag": "NOW BUILDING",
       "icon": "book",
       "repo": "https://github.com/catou88/LegalLibrary"
+    },
+    {
+      "name": "MEALMATCH",
+      "tech": "AGENT HACKS",
+      "blurb": "Food agent that compares Uber Eats and DoorDash and builds your cart",
+      "tag": "HACKATHON",
+      "icon": "bowl",
+      "repo": "https://github.com/blar-tw/agenthacks"
+    },
+    {
+      "name": "OPTIROUTE",
+      "tech": "IEOR 242A",
+      "blurb": "Tests whether reading the prompt picks the better chatbot",
+      "tag": "LLM ROUTING",
+      "icon": "signpost",
+      "repo": "https://github.com/catou88/OptiRoute"
+    },
+    {
+      "name": "BAY WHEELS",
+      "tech": "IEOR 240",
+      "blurb": "Plans overnight bike moves for many possible days, 12% cheaper",
+      "tag": "CO-OP",
+      "icon": "bike",
+      "repo": "https://github.com/Obitlyy/IEOR240-Bay-Wheels"
+    },
+    {
+      "name": "ROCKETX",
+      "tech": "PY + POSTGRES",
+      "blurb": "Autonomous ground segment that runs missions in a space race sim",
+      "tag": "CO-OP",
+      "icon": "rocket",
+      "repo": "https://github.com/rishabhcli/rocketx"
     }
   ]
 }
